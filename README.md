@@ -49,12 +49,13 @@ I turn ideas into useful products — from mobile apps and developer tools to AI
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Pixmori&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="Pixmori's GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pixmori&layout=compact&hide_border=true&theme=transparent" alt="Top languages" />
+[![Followers](https://img.shields.io/github/followers/Pixmori?label=Followers&style=for-the-badge&logo=github&color=181717)](https://github.com/Pixmori?tab=followers)
+[![Public repositories](https://img.shields.io/badge/Public%20repositories-Explore%20all-181717?style=for-the-badge&logo=github)](https://github.com/Pixmori?tab=repositories)
+[![Modelify Studio stars](https://img.shields.io/github/stars/Pixmori/Modelify-Studio?label=Modelify%20Studio&style=for-the-badge&logo=github&color=181717)](https://github.com/Pixmori/Modelify-Studio)
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=Pixmori&hide_border=true&theme=transparent" alt="GitHub streak" />
+[![GitHub streak](https://streak-stats.demolab.com?user=Pixmori&hide_border=true&theme=transparent)](https://github.com/Pixmori)
 
 </div>
 
