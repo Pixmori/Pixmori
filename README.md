@@ -63,7 +63,11 @@ I turn ideas into useful products — from mobile apps and developer tools to AI
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Pixmori/Pixmori/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pixmori/Pixmori/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Pixmori/Pixmori/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/Pixmori/Pixmori/output/github-contribution-grid-snake.svg" />
+</picture>
 
 </div>
 
