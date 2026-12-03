@@ -38,10 +38,13 @@ I turn ideas into useful products — from mobile apps and developer tools to AI
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [**Modelify Studio**](https://github.com/Pixmori/Modelify-Studio) | An open-source, self-hostable AI fashion photography studio for e-commerce. | Next.js · TypeScript · AI |
-| [**TubeSavely**](https://github.com/Pixmori/TubeSavely) | A cross-platform media utility project. | Flutter · Dart |
-| [**TubeSavely Web**](https://github.com/Pixmori/TubeSavely-Vue) | The web interface for the TubeSavely ecosystem. | Vue 3 · TypeScript · Vite |
-| [**TubeSavely Server**](https://github.com/Pixmori/TubeSavely-Server) | Backend APIs and services for TubeSavely. | Python · FastAPI |
+| [**Modelify Studio**](https://github.com/Pixmori/Modelify-Studio) | An Apache-2.0 AI fashion photography studio in early development. | Next.js · TypeScript · AI |
+| [**TubeSavely**](https://github.com/Pixmori/TubeSavely) | A cross-platform media utility under MIT. | Flutter · Dart |
+| [**TubeSavely Web**](https://github.com/Pixmori/TubeSavely-Vue) | The TubeSavely web client under MIT. | Vue 3 · TypeScript · Vite |
+| [**TubeSavely Server**](https://github.com/Pixmori/TubeSavely-Server) | The TubeSavely backend under MIT. | Python · FastAPI |
+| [**iMovie**](https://github.com/Pixmori/iMovie) | Android movie player with LibVLC. | Kotlin ? Compose |
+| [**Woodenfish**](https://github.com/Pixmori/Woodenfish) | Digital wooden fish with sound and a tap counter. | Flutter ? Dart |
+| [**Halo Wallpaper**](https://github.com/Pixmori/Halo-Wallpaper) | Wallpaper browser with categories and previews. | Flutter ? Dart |
 
 > More experiments and projects are available on my [repositories page](https://github.com/Pixmori?tab=repositories).
 
