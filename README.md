@@ -42,9 +42,9 @@ I turn ideas into useful products — from mobile apps and developer tools to AI
 | [**TubeSavely**](https://github.com/Pixmori/TubeSavely) | A cross-platform media utility under MIT. | Flutter · Dart |
 | [**TubeSavely Web**](https://github.com/Pixmori/TubeSavely-Vue) | The TubeSavely web client under MIT. | Vue 3 · TypeScript · Vite |
 | [**TubeSavely Server**](https://github.com/Pixmori/TubeSavely-Server) | The TubeSavely backend under MIT. | Python · FastAPI |
-| [**iMovie**](https://github.com/Pixmori/iMovie) | Android movie player with LibVLC. | Kotlin ? Compose |
-| [**Woodenfish**](https://github.com/Pixmori/Woodenfish) | Digital wooden fish with sound and a tap counter. | Flutter ? Dart |
-| [**Halo Wallpaper**](https://github.com/Pixmori/Halo-Wallpaper) | Wallpaper browser with categories and previews. | Flutter ? Dart |
+| [**iMovie**](https://github.com/Pixmori/iMovie) | Android movie player with LibVLC. | Kotlin · Compose |
+| [**Woodenfish**](https://github.com/Pixmori/Woodenfish) | Digital wooden fish with sound and a tap counter. | Flutter · Dart |
+| [**Halo Wallpaper**](https://github.com/Pixmori/Halo-Wallpaper) | Wallpaper browser with categories and previews. | Flutter · Dart |
 
 > More experiments and projects are available on my [repositories page](https://github.com/Pixmori?tab=repositories).
 
