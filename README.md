@@ -1,18 +1,13 @@
-<!--
-  Hi, I'm Pixmori.
-  This is the profile README for github.com/Pixmori.
--->
-
 <div align="center">
 
-# Hey, I'm Pixmori 👋
+# Hey, I'm Pixmori.
 
-### Independent Developer · Product Builder · Open-Source Enthusiast
+### Independent Developer · Product Builder
 
-I turn ideas into useful products — from mobile apps and developer tools to AI-powered experiences.
+Building useful products across Android, Flutter, Web, and AI.
 
 [![Website](https://img.shields.io/badge/Website-cosyment.com-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://cosyment.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Pixmori-181717?style=for-the-badge&logo=github)](https://github.com/Pixmori)
+[![Modelify](https://img.shields.io/badge/Modelify-AI%20Fashion-111111?style=for-the-badge)](https://modelify.fit)
 
 </div>
 
@@ -20,33 +15,58 @@ I turn ideas into useful products — from mobile apps and developer tools to AI
 
 ## About me
 
-- 🚀 Building independent products and practical software.
-- 🧠 Interested in **Android, Flutter, full-stack development, AI, and product engineering**.
-- 🛠️ Enjoy working across the stack — from mobile interfaces to APIs and infrastructure.
-- 🌱 Learning by shipping, iterating, and sharing what I build.
-- 🤝 Open to meaningful collaborations and interesting ideas.
+I'm an independent developer with a background in Android development. I build and ship mobile apps, web products, developer tools, and AI-powered experiences — from interface design to APIs and infrastructure.
+
+My focus is on practical software, thoughtful product design, and sustainable open-source projects.
 
 ## Tech stack
 
+| Area | Technologies |
+| --- | --- |
+| Mobile | Kotlin · Java · Jetpack Compose · Flutter · Dart |
+| Web | TypeScript · Next.js · React · Vue · Vite |
+| Backend & Data | Python · FastAPI · PostgreSQL · MySQL · Redis |
+| Infrastructure | Supabase · Docker · Vercel · Cloudflare · Git |
+
 <div align="center">
 
-[![My Skills](https://skillicons.dev/icons?i=kotlin,java,androidstudio,flutter,dart,typescript,javascript,vue,react,nextjs,python,fastapi,supabase,postgres,mysql,redis,docker,vercel,cloudflare,git,github,linux&perline=11)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=kotlin,java,androidstudio,flutter,dart,typescript,nextjs,react,vue,python,fastapi,postgres,mysql,redis,supabase,docker,vercel,cloudflare,git&perline=10)](https://skillicons.dev)
 
 </div>
 
-## Selected projects
+## Products & open source
 
-| Project | What it is | Stack |
+### AI & e-commerce
+
+| Project | Description |
+| --- | --- |
+| [**Modelify**](https://modelify.fit) | AI virtual try-on and fashion product imagery for e-commerce sellers. |
+| [**Modelify Studio**](https://github.com/Pixmori/Modelify-Studio) | Open-source fashion photography resources, prompts, lightweight tools, and practical examples. |
+
+### TubeSavely ecosystem
+
+| Project | Description | Stack |
 | --- | --- | --- |
-| [**Modelify Studio**](https://github.com/Pixmori/Modelify-Studio) | An Apache-2.0 AI fashion photography studio in early development. | Next.js · TypeScript · AI |
-| [**TubeSavely**](https://github.com/Pixmori/TubeSavely) | A cross-platform media utility under MIT. | Flutter · Dart |
-| [**TubeSavely Web**](https://github.com/Pixmori/TubeSavely-Vue) | The TubeSavely web client under MIT. | Vue 3 · TypeScript · Vite |
-| [**TubeSavely Server**](https://github.com/Pixmori/TubeSavely-Server) | The TubeSavely backend under MIT. | Python · FastAPI |
-| [**iMovie**](https://github.com/Pixmori/iMovie) | Android movie player with LibVLC. | Kotlin · Compose |
-| [**Woodenfish**](https://github.com/Pixmori/Woodenfish) | Digital wooden fish with sound and a tap counter. | Flutter · Dart |
-| [**Halo Wallpaper**](https://github.com/Pixmori/Halo-Wallpaper) | Wallpaper browser with categories and previews. | Flutter · Dart |
+| [**TubeSavely**](https://github.com/Pixmori/TubeSavely) | Cross-platform media download utility. | Flutter · Dart |
+| [**TubeSavely Web**](https://github.com/Pixmori/TubeSavely-Web) | Web client for multi-platform media downloads. | Vue · TypeScript · Vite |
+| [**TubeSavely Backend**](https://github.com/Pixmori/TubeSavely-Backend) | API for multi-platform media extraction. | Python · FastAPI |
 
-> More experiments and projects are available on my [repositories page](https://github.com/Pixmori?tab=repositories).
+[Visit TubeSavely](https://tubesavely.com)
+
+### Mobile apps
+
+| Project | Description | Stack |
+| --- | --- | --- |
+| [**LitePix**](https://github.com/Pixmori/LitePix) | Offline-first image compression and EXIF privacy toolkit in development. | Kotlin · Jetpack Compose |
+| [**iMovie**](https://github.com/Pixmori/iMovie) | Android movie player powered by LibVLC. | Kotlin · Jetpack Compose |
+| [**Halo Wallpaper**](https://github.com/Pixmori/Halo-Wallpaper) | Wallpaper browser with categories, discovery, and previews. | Flutter · Dart |
+| [**Woodenfish**](https://github.com/Pixmori/Woodenfish) | Digital wooden fish with sound and a tap counter. | Flutter · Dart |
+
+### Personal website
+
+[**Cosyment**](https://cosyment.com) — my developer portfolio and home for independent products and ideas. [Source code](https://github.com/Pixmori/Cosyment)
+
+[Explore all public repositories](https://github.com/Pixmori?tab=repositories)
 
 ## GitHub activity
 
@@ -80,6 +100,6 @@ I turn ideas into useful products — from mobile apps and developer tools to AI
 
 ### Build with intent. Ship with care.
 
-**[cosyment.com](https://cosyment.com)** · Independent by choice. Building with intent.
+**[cosyment.com](https://cosyment.com)** · Independent by choice.
 
 </div>
