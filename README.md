@@ -57,9 +57,10 @@ My focus is on practical software, thoughtful product design, and sustainable op
 
 | Project | Description | Stack |
 | --- | --- | --- |
-| [**LitePix**](https://github.com/Pixmori/LitePix) | Offline-first image compression and EXIF privacy toolkit in development. | Kotlin · Jetpack Compose |
+| [**Vistara**](https://github.com/Pixmori/Vistara) | Native Android app for discovering, editing, and enjoying static and live video wallpapers. | Kotlin · Jetpack Compose · Media3 |
+| [**LitePix**](https://github.com/Pixmori/LitePix) | Offline-first image compression and EXIF privacy toolkit. | Kotlin · Jetpack Compose |
 | [**iMovie**](https://github.com/Pixmori/iMovie) | Android movie player powered by LibVLC. | Kotlin · Jetpack Compose |
-| [**Halo Wallpaper**](https://github.com/Pixmori/Halo-Wallpaper) | Wallpaper browser with categories, discovery, and previews. | Flutter · Dart |
+| [**Halo Wallpaper**](https://github.com/Pixmori/Halo-Wallpaper) | Flutter wallpaper browser with categories, discovery, and previews. | Flutter · Dart |
 | [**Woodenfish**](https://github.com/Pixmori/Woodenfish) | Digital wooden fish with sound and a tap counter. | Flutter · Dart |
 
 ### Personal website
