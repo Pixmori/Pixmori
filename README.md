@@ -1,5 +1,11 @@
 <div align="center">
 
+<img src="./assets/profile-banner.svg" alt="Pixmori — Independent Developer and Product Builder" width="100%" />
+
+</div>
+
+<div align="center">
+
 # Hey, I'm Pixmori.
 
 ### Independent Developer · Product Builder
