@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg" alt="Pixmori — Independent Developer and Product Builder" width="100%" />
+<img src="./assets/profile-banner.jpg" alt="Pixmori — Independent Developer and Product Builder" width="100%" />
 
 </div>
 
