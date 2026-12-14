@@ -55,7 +55,8 @@ My focus is on practical software, thoughtful product design, and sustainable op
 | --- | --- | --- |
 | [**TubeSavely**](https://github.com/Pixmori/TubeSavely) | Cross-platform media download utility. | Flutter · Dart |
 | [**TubeSavely Web**](https://github.com/Pixmori/TubeSavely-Web) | Web client for multi-platform media downloads. | Vue · TypeScript · Vite |
-| [**TubeSavely Backend**](https://github.com/Pixmori/TubeSavely-Backend) | API for multi-platform media extraction. | Python · FastAPI |
+
+Both clients use a shared API. The backend source code is private.
 
 [Visit TubeSavely](https://tubesavely.com)
 
