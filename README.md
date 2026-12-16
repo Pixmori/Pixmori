@@ -29,7 +29,7 @@ My focus is on practical software, thoughtful product design, and sustainable op
 
 <table width="100%">
   <thead>
-    <tr><th align="left">Area</th><th align="left">Technologies</th></tr>
+    <tr><th width="24%" align="left">Area</th><th width="76%" align="left">Technologies</th></tr>
   </thead>
   <tbody>
     <tr><td>Mobile</td><td>Kotlin · Java · Jetpack Compose · Flutter · Dart</td></tr>
@@ -51,7 +51,7 @@ My focus is on practical software, thoughtful product design, and sustainable op
 
 <table width="100%">
   <thead>
-    <tr><th align="left">Project</th><th align="left">Description</th></tr>
+    <tr><th width="24%" align="left">Project</th><th width="76%" align="left">Description</th></tr>
   </thead>
   <tbody>
     <tr><td><a href="https://modelify.fit"><strong>Modelify</strong></a></td><td>AI virtual try-on and fashion product imagery for e-commerce sellers.</td></tr>
@@ -63,7 +63,7 @@ My focus is on practical software, thoughtful product design, and sustainable op
 
 <table width="100%">
   <thead>
-    <tr><th align="left">Project</th><th align="left">Description</th><th align="left">Stack</th></tr>
+    <tr><th width="22%" align="left">Project</th><th width="53%" align="left">Description</th><th width="25%" align="left">Stack</th></tr>
   </thead>
   <tbody>
     <tr><td><a href="https://github.com/Pixmori/TubeSavely"><strong>TubeSavely</strong></a></td><td>Cross-platform media download utility.</td><td>Flutter · Dart</td></tr>
@@ -79,7 +79,7 @@ Both clients use a shared API. The backend source code is private.
 
 <table width="100%">
   <thead>
-    <tr><th align="left">Project</th><th align="left">Description</th><th align="left">Stack</th></tr>
+    <tr><th width="22%" align="left">Project</th><th width="53%" align="left">Description</th><th width="25%" align="left">Stack</th></tr>
   </thead>
   <tbody>
     <tr><td><a href="https://github.com/Pixmori/Vistara"><strong>Vistara</strong></a></td><td>Native Android app for discovering, editing, and enjoying static and live video wallpapers.</td><td>Kotlin · Jetpack Compose · Media3</td></tr>
