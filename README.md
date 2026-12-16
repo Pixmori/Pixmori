@@ -27,12 +27,17 @@ My focus is on practical software, thoughtful product design, and sustainable op
 
 ## Tech stack
 
-| Area | Technologies |
-| --- | --- |
-| Mobile | Kotlin · Java · Jetpack Compose · Flutter · Dart |
-| Web | TypeScript · Next.js · React · Vue · Vite |
-| Backend & Data | Python · FastAPI · PostgreSQL · MySQL · Redis |
-| Infrastructure | Supabase · Docker · Vercel · Cloudflare · Git |
+<table width="100%">
+  <thead>
+    <tr><th align="left">Area</th><th align="left">Technologies</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Mobile</td><td>Kotlin · Java · Jetpack Compose · Flutter · Dart</td></tr>
+    <tr><td>Web</td><td>TypeScript · Next.js · React · Vue · Vite</td></tr>
+    <tr><td>Backend &amp; Data</td><td>Python · FastAPI · PostgreSQL · MySQL · Redis</td></tr>
+    <tr><td>Infrastructure</td><td>Supabase · Docker · Vercel · Cloudflare · Git</td></tr>
+  </tbody>
+</table>
 
 <div align="center">
 
@@ -44,17 +49,27 @@ My focus is on practical software, thoughtful product design, and sustainable op
 
 ### AI & e-commerce
 
-| Project | Description |
-| --- | --- |
-| [**Modelify**](https://modelify.fit) | AI virtual try-on and fashion product imagery for e-commerce sellers. |
-| [**Modelify Studio**](https://github.com/Pixmori/Modelify-Studio) | Open-source fashion photography resources, prompts, lightweight tools, and practical examples. |
+<table width="100%">
+  <thead>
+    <tr><th align="left">Project</th><th align="left">Description</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><a href="https://modelify.fit"><strong>Modelify</strong></a></td><td>AI virtual try-on and fashion product imagery for e-commerce sellers.</td></tr>
+    <tr><td><a href="https://github.com/Pixmori/Modelify-Studio"><strong>Modelify Studio</strong></a></td><td>Open-source fashion photography resources, prompts, lightweight tools, and practical examples.</td></tr>
+  </tbody>
+</table>
 
 ### TubeSavely ecosystem
 
-| Project | Description | Stack |
-| --- | --- | --- |
-| [**TubeSavely**](https://github.com/Pixmori/TubeSavely) | Cross-platform media download utility. | Flutter · Dart |
-| [**TubeSavely Web**](https://github.com/Pixmori/TubeSavely-Web) | Web client for multi-platform media downloads. | Vue · TypeScript · Vite |
+<table width="100%">
+  <thead>
+    <tr><th align="left">Project</th><th align="left">Description</th><th align="left">Stack</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><a href="https://github.com/Pixmori/TubeSavely"><strong>TubeSavely</strong></a></td><td>Cross-platform media download utility.</td><td>Flutter · Dart</td></tr>
+    <tr><td><a href="https://github.com/Pixmori/TubeSavely-Web"><strong>TubeSavely Web</strong></a></td><td>Web client for multi-platform media downloads.</td><td>Vue · TypeScript · Vite</td></tr>
+  </tbody>
+</table>
 
 Both clients use a shared API. The backend source code is private.
 
@@ -62,13 +77,18 @@ Both clients use a shared API. The backend source code is private.
 
 ### Mobile apps
 
-| Project | Description | Stack |
-| --- | --- | --- |
-| [**Vistara**](https://github.com/Pixmori/Vistara) | Native Android app for discovering, editing, and enjoying static and live video wallpapers. | Kotlin · Jetpack Compose · Media3 |
-| [**LitePix**](https://github.com/Pixmori/LitePix) | Offline-first image compression and EXIF privacy toolkit. | Kotlin · Jetpack Compose |
-| [**iMovie**](https://github.com/Pixmori/iMovie) | Android movie player powered by LibVLC. | Kotlin · Jetpack Compose |
-| [**Halo Wallpaper**](https://github.com/Pixmori/Halo-Wallpaper) | Flutter wallpaper browser with categories, discovery, and previews. | Flutter · Dart |
-| [**Woodenfish**](https://github.com/Pixmori/Woodenfish) | Digital wooden fish with sound and a tap counter. | Flutter · Dart |
+<table width="100%">
+  <thead>
+    <tr><th align="left">Project</th><th align="left">Description</th><th align="left">Stack</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><a href="https://github.com/Pixmori/Vistara"><strong>Vistara</strong></a></td><td>Native Android app for discovering, editing, and enjoying static and live video wallpapers.</td><td>Kotlin · Jetpack Compose · Media3</td></tr>
+    <tr><td><a href="https://github.com/Pixmori/LitePix"><strong>LitePix</strong></a></td><td>Offline-first image compression and EXIF privacy toolkit.</td><td>Kotlin · Jetpack Compose</td></tr>
+    <tr><td><a href="https://github.com/Pixmori/iMovie"><strong>iMovie</strong></a></td><td>Android movie player powered by LibVLC.</td><td>Kotlin · Jetpack Compose</td></tr>
+    <tr><td><a href="https://github.com/Pixmori/Halo-Wallpaper"><strong>Halo Wallpaper</strong></a></td><td>Flutter wallpaper browser with categories, discovery, and previews.</td><td>Flutter · Dart</td></tr>
+    <tr><td><a href="https://github.com/Pixmori/Woodenfish"><strong>Woodenfish</strong></a></td><td>Digital wooden fish with sound and a tap counter.</td><td>Flutter · Dart</td></tr>
+  </tbody>
+</table>
 
 ### Personal website
 
