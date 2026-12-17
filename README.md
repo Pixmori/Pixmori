@@ -47,41 +47,23 @@ My focus is on practical software, thoughtful product design, and sustainable op
 
 ## Products & open source
 
-### AI & e-commerce
-
-<table width="100%">
+<table>
   <thead>
-    <tr><th width="24%" align="left">Project</th><th width="76%" align="left">Description</th></tr>
+    <tr><th scope="col" align="left">Project</th><th scope="col" align="left">Description</th><th scope="col" align="left">Stack</th></tr>
   </thead>
   <tbody>
-    <tr><td><a href="https://modelify.fit"><strong>Modelify</strong></a></td><td>AI virtual try-on and fashion product imagery for e-commerce sellers.</td></tr>
-    <tr><td><a href="https://github.com/Pixmori/Modelify-Studio"><strong>Modelify Studio</strong></a></td><td>Open-source fashion photography resources, prompts, lightweight tools, and practical examples.</td></tr>
+    <tr><th colspan="3" scope="rowgroup" align="left">AI &amp; e-commerce</th></tr>
+    <tr><td><a href="https://modelify.fit"><strong>Modelify</strong></a></td><td colspan="2">AI virtual try-on and fashion product imagery for e-commerce sellers.</td></tr>
+    <tr><td><a href="https://github.com/Pixmori/Modelify-Studio"><strong>Modelify Studio</strong></a></td><td colspan="2">Open-source fashion photography resources, prompts, lightweight tools, and practical examples.</td></tr>
   </tbody>
-</table>
-
-### TubeSavely ecosystem
-
-<table width="100%">
-  <thead>
-    <tr><th width="22%" align="left">Project</th><th width="53%" align="left">Description</th><th width="25%" align="left">Stack</th></tr>
-  </thead>
   <tbody>
+    <tr><th colspan="3" scope="rowgroup" align="left">TubeSavely ecosystem</th></tr>
     <tr><td><a href="https://github.com/Pixmori/TubeSavely"><strong>TubeSavely</strong></a></td><td>Cross-platform media download utility.</td><td>Flutter · Dart</td></tr>
     <tr><td><a href="https://github.com/Pixmori/TubeSavely-Web"><strong>TubeSavely Web</strong></a></td><td>Web client for multi-platform media downloads.</td><td>Vue · TypeScript · Vite</td></tr>
+    <tr><td colspan="3">Both clients use a shared API. The backend source code is private. <a href="https://tubesavely.com">Visit TubeSavely</a>.</td></tr>
   </tbody>
-</table>
-
-Both clients use a shared API. The backend source code is private.
-
-[Visit TubeSavely](https://tubesavely.com)
-
-### Mobile apps
-
-<table width="100%">
-  <thead>
-    <tr><th width="22%" align="left">Project</th><th width="53%" align="left">Description</th><th width="25%" align="left">Stack</th></tr>
-  </thead>
   <tbody>
+    <tr><th colspan="3" scope="rowgroup" align="left">Mobile apps</th></tr>
     <tr><td><a href="https://github.com/Pixmori/Vistara"><strong>Vistara</strong></a></td><td>Native Android app for discovering, editing, and enjoying static and live video wallpapers.</td><td>Kotlin · Jetpack Compose · Media3</td></tr>
     <tr><td><a href="https://github.com/Pixmori/LitePix"><strong>LitePix</strong></a></td><td>Offline-first image compression and EXIF privacy toolkit.</td><td>Kotlin · Jetpack Compose</td></tr>
     <tr><td><a href="https://github.com/Pixmori/iMovie"><strong>iMovie</strong></a></td><td>Android movie player powered by LibVLC.</td><td>Kotlin · Jetpack Compose</td></tr>
