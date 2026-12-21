@@ -10,10 +10,11 @@
 
 ### Independent Developer · Product Builder
 
-Building useful products across Android, Flutter, Web, and AI.
+Building useful products and open-source resources across Android, Flutter, Web, and AI.
 
 [![Website](https://img.shields.io/badge/Website-cosyment.com-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://cosyment.com)
 [![Modelify](https://img.shields.io/badge/Modelify-AI%20Fashion-111111?style=for-the-badge)](https://modelify.fit)
+[![TubeSavely](https://img.shields.io/badge/TubeSavely-Media%20Tools-111111?style=for-the-badge)](https://tubesavely.com)
 
 </div>
 
@@ -49,7 +50,7 @@ My focus is on practical software, thoughtful product design, and sustainable op
 
 <table>
   <thead>
-    <tr><th scope="col" align="left">Project</th><th scope="col" align="left">Description</th><th scope="col" align="left">Stack</th></tr>
+    <tr><th scope="col" align="left">Project</th><th scope="col" align="left">Description</th><th scope="col" align="left">Stack / type</th></tr>
   </thead>
   <tbody>
     <tr><th colspan="3" scope="rowgroup" align="left">AI &amp; e-commerce</th></tr>
@@ -61,6 +62,14 @@ My focus is on practical software, thoughtful product design, and sustainable op
     <tr><td><a href="https://github.com/Pixmori/TubeSavely"><strong>TubeSavely</strong></a></td><td>Cross-platform media download utility.</td><td>Flutter · Dart</td></tr>
     <tr><td><a href="https://github.com/Pixmori/TubeSavely-Web"><strong>TubeSavely Web</strong></a></td><td>Web client for multi-platform media downloads.</td><td>Vue · TypeScript · Vite</td></tr>
     <tr><td colspan="3">Both clients use a shared API. The backend source code is private. <a href="https://tubesavely.com">Visit TubeSavely</a>.</td></tr>
+  </tbody>
+  <tbody>
+    <tr><th colspan="3" scope="rowgroup" align="left">AI &amp; video resources</th></tr>
+    <tr><td><a href="https://github.com/Pixmori/awesome-muse-video-prompts"><strong>Muse Video Prompts</strong></a></td><td>Curated prompts for realistic AI video, including UGC, vlogs, fashion, and dialogue.</td><td>Prompt collection</td></tr>
+    <tr><td><a href="https://github.com/Pixmori/awesome-ai-fashion-model-prompts"><strong>AI Fashion Model Prompts</strong></a></td><td>An emerging collection for on-model imagery, virtual try-on, and fashion editorials.</td><td>Prompt collection</td></tr>
+    <tr><td><a href="https://github.com/Pixmori/awesome-ugc-ad-prompts"><strong>UGC Ad Prompts</strong></a></td><td>An emerging collection for AI product testimonials, demos, and unboxing videos.</td><td>Prompt collection</td></tr>
+    <tr><td><a href="https://github.com/Pixmori/awesome-douyin-dance-prompts"><strong>Douyin Dance Prompts</strong></a></td><td>An emerging Chinese-language collection for dance, transitions, and short-form video.</td><td>Prompt collection</td></tr>
+    <tr><td><a href="https://github.com/Pixmori/awesome-chinese-video-tools"><strong>Chinese Video Tools</strong></a></td><td>A growing directory of video tools, APIs, and resources for Chinese platforms.</td><td>Tool directory</td></tr>
   </tbody>
   <tbody>
     <tr><th colspan="3" scope="rowgroup" align="left">Mobile apps</th></tr>
@@ -85,6 +94,7 @@ My focus is on practical software, thoughtful product design, and sustainable op
 [![Followers](https://img.shields.io/github/followers/Pixmori?label=Followers&style=for-the-badge&logo=github&color=181717)](https://github.com/Pixmori?tab=followers)
 [![Public repositories](https://img.shields.io/badge/Public%20repositories-Explore%20all-181717?style=for-the-badge&logo=github)](https://github.com/Pixmori?tab=repositories)
 [![Modelify Studio stars](https://img.shields.io/github/stars/Pixmori/Modelify-Studio?label=Modelify%20Studio&style=for-the-badge&logo=github&color=181717)](https://github.com/Pixmori/Modelify-Studio)
+[![TubeSavely stars](https://img.shields.io/github/stars/Pixmori/TubeSavely?label=TubeSavely&style=for-the-badge&logo=github&color=181717)](https://github.com/Pixmori/TubeSavely)
 
 <br/>
 
