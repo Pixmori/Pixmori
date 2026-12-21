@@ -33,10 +33,10 @@ My focus is on practical software, thoughtful product design, and sustainable op
     <tr><th width="24%" align="left">Area</th><th width="76%" align="left">Technologies</th></tr>
   </thead>
   <tbody>
-    <tr><td>Mobile</td><td>Kotlin · Java · Jetpack Compose · Flutter · Dart</td></tr>
-    <tr><td>Web</td><td>TypeScript · Next.js · React · Vue · Vite</td></tr>
+    <tr><td>Mobile</td><td>Kotlin · Java · Jetpack Compose · Flutter · Dart · Riverpod · Hilt · Room · Retrofit · OkHttp · WorkManager · Media3</td></tr>
+    <tr><td>Web</td><td>TypeScript · Next.js · React · Vue · Vite · Quasar</td></tr>
     <tr><td>Backend &amp; Data</td><td>Python · FastAPI · PostgreSQL · MySQL · Redis</td></tr>
-    <tr><td>Infrastructure</td><td>Supabase · Docker · Vercel · Cloudflare · Git</td></tr>
+    <tr><td>Infrastructure</td><td>Supabase · Docker · Vercel · Cloudflare · Nginx · Git · GitHub Actions</td></tr>
   </tbody>
 </table>
 
